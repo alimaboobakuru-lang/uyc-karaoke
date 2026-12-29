@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UYC Karaoke Challenge</title>
+<meta name="description" content="Line-up, attendee voting and live leaderboard for the UYC Karaoke Challenge, Kulhudhuffushi.">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="rainbow"></div>
+<header><div class="wrap">
+  <a class="brand" href="#home"><img class="logo" src="/logo.svg" alt="Red Crescent Youth"><span class="btext">UYC Karaoke Challenge<small>MRC Kulhudhuffushi UYC</small></span></a>
+  <nav id="nav">
+    <a href="#home" class="hs" data-r="home">Performances</a>
+    <a href="#leaderboard" data-r="leaderboard">Leaderboard</a>
+    <a href="#vote" class="cta" data-r="vote">Vote</a>
+  </nav>
+</div></header>
+<div id="offline" class="offline" hidden>Connection lost. Trying again…</div>
+<main id="app" class="wrap"><p class="hint loading">Loading…</p></main>
+<footer><img class="logo" src="/logo.svg" alt="">Organised by MRC Kulhudhuffushi City Unit Youth Council<br><a class="staff" href="#admin">Organisers</a></footer>
+<div id="modal"></div><div id="toast" class="toast" role="status"></div>
+<script src="/app.js" type="module"></script>
+</body>
+</html>
